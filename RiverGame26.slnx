@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RiverGame26/RiverGame26.vcxproj" Id="ce95dbd8-5273-43f8-a43c-97528988d11b" />
+</Solution>
